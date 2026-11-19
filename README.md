@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm Diogo (`@Diogo2424162`) 👋
 
-<!--
-**Diogo2424162/Diogo2424162** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Studying **Systems Development** and **Optometry** — building practical projects focused on logic, data structures, byte manipulation, web development, and automation. Always trying to understand how things work under the hood.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently Working On
+
+- ☕ **Java:** low-level byte handling, compression/encryption, and game/rule engines *(moving into APIs & servers)*.
+- 🌐 **Web:** building interfaces and experiments with HTML, CSS, JavaScript, and React.
+- 🐍 **Python:** automating repetitive workflows with custom scripts.
+
+---
+
+### ⚡ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,git,github,vscode" alt="Tech Stack" />
+</p>
