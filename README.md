@@ -15,5 +15,5 @@ Studying **Systems Development** and **Optometry** — building practical projec
 ### ⚡ Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,git,github,vscode" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,git,github,vscode" alt="Tech Stack" />
 </p>
