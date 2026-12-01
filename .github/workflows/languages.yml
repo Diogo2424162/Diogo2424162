@@ -12,11 +12,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-
       - name: Generate languages SVG
         uses: lowlighter/metrics@latest
         with:
@@ -28,15 +23,3 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_indepth: yes
           config_timezone: America/Sao_Paulo
-
-      - name: Commit and push SVG
-        run: |
-          git config --local user.name "github-actions[bot]"
-          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add languages.svg
-          if git diff --staged --quiet; then
-            echo "Sem alterações no SVG"
-          else
-            git commit -m "chore: update languages SVG"
-            git push
-          fi
