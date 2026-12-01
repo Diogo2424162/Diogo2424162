@@ -2,8 +2,8 @@ name: Update Languages SVG
 
 on:
   schedule:
-    - cron: "0 6 * * *" # Roda todo dia às 06:00 UTC
-  workflow_dispatch: # Permite rodar manualmente pela aba Actions
+    - cron: "0 6 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Generate languages SVG
         uses: lowlighter/metrics@latest
@@ -32,5 +34,9 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add languages.svg
-          git diff --staged --quiet || git commit -m "chore: update languages SVG"
-          git push
+          if git diff --staged --quiet; then
+            echo "Sem alterações no SVG"
+          else
+            git commit -m "chore: update languages SVG"
+            git push
+          fi
