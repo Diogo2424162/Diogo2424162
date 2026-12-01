@@ -19,6 +19,11 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: languages.svg
           base: ""
+          base_header: 0
+          base_activity: 0
+          base_community: 0
+          base_repositories: 0
+          base_metadata: 0
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_indepth: yes
